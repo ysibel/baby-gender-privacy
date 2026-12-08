@@ -1,325 +1,179 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gizlilik Politikası — Baby Gender Prediction</title>
-  <meta name="description" content="Baby Gender Prediction uygulamasının gizlilik politikası.">
-  <style>
-    :root {
-      --cream: #FBF1E9;
-      --panel: #FFFFFF;
-      --brown: #8D563E;
-      --brown-soft: #B15D55;
-      --text: #5C3017;
-      --muted: #9A7B6A;
-      --pink: #D06363;
-      --blue: #327687;
-      --line: #E8D5C6;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: "Georgia", "Bookman Old Style", serif;
-      background: linear-gradient(160deg, #FBF1E9 0%, #F6E3D8 100%);
-      color: var(--text);
-      min-height: 100vh;
-    }
-    header {
-      text-align: center;
-      padding: 36px 20px 10px;
-    }
-    .baby {
-      font-size: 46px;
-      letter-spacing: 6px;
-    }
-    .logo {
-      width: 92px;
-      height: 92px;
-      border-radius: 20px;
-      box-shadow: 0 6px 18px rgba(141, 86, 62, 0.18);
-    }
-    .baby .g { color: var(--pink); }
-    .baby .b { color: var(--blue); }
-    header h1 {
-      font-size: 24px;
-      color: var(--brown);
-      margin: 10px 0 0;
-      font-weight: 700;
-    }
-    .lang-switch {
-      text-align: center;
-      margin: 14px 0 0;
-    }
-    .lang-switch button {
-      background: transparent;
-      border: 1.5px solid var(--brown-soft);
-      color: var(--brown-soft);
-      font-family: inherit;
-      font-weight: 700;
-      padding: 5px 16px;
-      margin: 0 4px;
-      border-radius: 18px;
-      cursor: pointer;
-      font-size: 13px;
-    }
-    .lang-switch button.active {
-      background: var(--brown-soft);
-      color: #fff;
-    }
-    .container {
-      max-width: 640px;
-      margin: 18px auto 0;
-      padding: 28px 22px 48px;
-    }
-    .card {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 26px 24px;
-      box-shadow: 0 8px 24px rgba(141, 86, 62, 0.08);
-    }
-    h2 {
-      font-size: 26px;
-      color: var(--brown);
-      margin: 0 0 4px;
-      text-align: center;
-    }
-    .date {
-      text-align: center;
-      font-size: 13px;
-      color: var(--muted);
-      margin-bottom: 24px;
-    }
-    h3 {
-      font-size: 18px;
-      color: var(--brown-soft);
-      margin: 26px 0 8px;
-    }
-    p, li {
-      font-size: 15px;
-      line-height: 1.75;
-      color: var(--text);
-    }
-    ul { padding-left: 20px; margin-top: 6px; }
-    li { margin-bottom: 5px; }
-    a { color: var(--pink); text-decoration: none; font-weight: 600; }
-    a:hover { text-decoration: underline; }
-    .divider {
-      border: none;
-      border-top: 1px solid var(--line);
-      margin: 26px 0;
-    }
-    footer {
-      text-align: center;
-      padding: 24px 20px 40px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    [data-lang]:not(.show) { display: none; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baby Gender Prediction — Gizlilik Politikası / Privacy Policy</title>
+<style>
+  :root {
+    --purple: #8D563E;
+    --purple-dark: #6B3F2C;
+    --purple-soft: #F3E6DE;
+    --bg: #FBF7F4;
+    --card: #FFFFFF;
+    --text: #3B2418;
+    --text-2: #6B3F2C;
+    --text-3: #8A6A5A;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0; background: var(--bg); color: var(--text);
+    line-height: 1.7; -webkit-font-smoothing: antialiased;
+  }
+  header {
+    background: linear-gradient(135deg, var(--purple), var(--purple-dark));
+    color: #fff; padding: 36px 24px 28px; text-align: center;
+  }
+  header .icon { font-size: 34px; line-height: 1; }
+  header h1 { margin: 10px 0 4px; font-size: 1.7em; font-weight: 800; letter-spacing: -0.5px; }
+  header p { margin: 0; opacity: 0.85; font-size: 0.95em; }
+
+  .lang-toggle {
+    display: flex; gap: 8px; justify-content: center;
+    margin: -20px auto 0; max-width: 760px; padding: 0 24px;
+  }
+  .lang-toggle button {
+    border: none; cursor: pointer; font-size: 14px; font-weight: 600;
+    padding: 10px 22px; border-radius: 22px; transition: all .18s;
+    background: var(--purple-soft); color: var(--text-2);
+    box-shadow: 0 2px 8px rgba(141,86,62,0.15);
+  }
+  .lang-toggle button.active { background: var(--purple); color: #fff; }
+
+  main { max-width: 760px; margin: 24px auto 48px; padding: 0 24px; }
+  .card {
+    background: var(--card); border-radius: 18px; padding: 28px 26px;
+    box-shadow: 0 6px 24px rgba(107,63,44,0.08);
+  }
+  .date { color: var(--text-3); font-size: 0.88em; margin-top: -4px; }
+  h2 { font-size: 1.15em; color: var(--purple-dark); margin: 1.7em 0 0.5em; }
+  ul { padding-left: 1.2em; }
+  li { margin: 0.4em 0; }
+  a { color: var(--purple); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  strong { color: var(--text); }
+  footer { text-align: center; color: var(--text-3); font-size: 0.82em; padding: 0 24px 36px; }
+</style>
 </head>
 <body>
 
-  <header>
-    <img class="logo" src="data:image/png;base64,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" alt="Baby Gender Prediction">
-    <h1><span class="g">Baby</span> <span class="b">Gender</span> Prediction</h1>
-    <div class="lang-switch">
-      <button id="btn-tr" onclick="setLang('tr')">TR</button>
-      <button id="btn-en" onclick="setLang('en')">EN</button>
-    </div>
-  </header>
+<header>
+  <div class="icon">👶</div>
+  <h1>Baby Gender Prediction</h1>
+  <p id="hdr-sub">Gizlilik Politikası ve Aydınlatma Metni</p>
+</header>
 
-  <!-- ===================== TÜRKÇE ===================== -->
-  <div class="container" data-lang="tr">
-    <div class="card">
-      <h2>Gizlilik Politikası</h2>
-      <p class="date">Son güncelleme: Haziran 2026</p>
+<div class="lang-toggle">
+  <button id="btn-tr" class="active" onclick="setLang('tr')">Türkçe</button>
+  <button id="btn-en" onclick="setLang('en')">English</button>
+</div>
 
-      <p>
-        Bu gizlilik politikası, <strong>Baby Gender Prediction</strong> uygulamasının
-        verilerinizi nasıl işlediğini açıklar. Uygulamayı kullanarak bu politikayı
-        kabul etmiş sayılırsınız.
-      </p>
+<main>
+  <div class="card">
 
-      <hr class="divider">
+    <!-- TÜRKÇE -->
+    <section id="content-tr">
+      <p>Bu metin, Baby Gender Prediction uygulamasını kullandığınızda kişisel verilerinizin nasıl işlendiğini 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesine göre açıklar.</p>
 
-      <h3>1. Topladığımız Veriler</h3>
-      <p>
-        Uygulama <strong>hesap, kayıt veya oturum açma gerektirmez</strong> ve adınız,
-        e-postanız gibi kişisel kimlik bilgilerinizi toplamaz.
-      </p>
-      <p style="margin-top:10px;">
-        Yaptığınız tahminler ve seçtiğiniz dil yalnızca <strong>cihazınızda yerel
-        olarak</strong> saklanır; bu veriler cihazınızdan dışarı çıkmaz ve tarafımıza
-        gönderilmez.
-      </p>
+      <h2>1. Veri Sorumlusu</h2>
+      <p>Sibel Yel (Atölye 101)<br>E-posta: <a href="mailto:atolye101@gmail.com">atolye101@gmail.com</a></p>
 
-      <hr class="divider">
-
-      <h3>2. Reklamlar</h3>
-      <p>
-        Uygulama, Google'ın reklam hizmeti <strong>Google AdMob</strong> aracılığıyla
-        reklam gösterir. AdMob, reklamları sunmak ve ölçmek için cihazınızdaki reklam
-        tanımlayıcısı ve genel kullanım/cihaz bilgileri gibi verileri işleyebilir.
-      </p>
-      <p style="margin-top:10px;">
-        iOS'ta, açılışta size <strong>izleme izni (App Tracking Transparency)</strong>
-        sorulur. İzin verirseniz reklamlar ilgi alanlarınıza göre kişiselleştirilebilir;
-        izin vermezseniz reklamlar yine gösterilir ancak kişiselleştirilmez.
-      </p>
-      <p style="margin-top:10px;">
-        Yetişkinlere yönelik veya uygunsuz içerikli reklamlar engellenmiştir
-        (en fazla "PG" derecesi).
-      </p>
-
-      <hr class="divider">
-
-      <h3>3. Üçüncü Taraf Hizmetler</h3>
-      <p>Uygulama aşağıdaki üçüncü taraf hizmetleri kullanır:</p>
+      <h2>2. Hangi Veriler, Hangi Amaçla İşlenir</h2>
       <ul>
-        <li><strong>Google AdMob</strong> — reklam gösterimi
-          (<a href="https://policies.google.com/privacy" target="_blank">Google Gizlilik Politikası</a>)</li>
-        <li><strong>Apple App Store</strong> — uygulama dağıtımı</li>
+        <li><strong>Hesap yoktur.</strong> Uygulama ad, e-posta ya da konum istemez; kamera, mikrofon, fotoğraf veya rehber izni kullanmaz.</li>
+        <li><strong>Cihazınızda kalan veriler:</strong> Girdiğiniz doğum tarihi ve gebe kalma tarihi, bulunan sonuç, favorileriniz (en çok 50 kayıt) ve seçtiğiniz dil, geçmiş listesini göstermek için yalnızca cihazınızda saklanır. Bu veriler bize ya da başkasına gönderilmez; uygulamayı silince veya geçmişi temizleyince silinir.</li>
+        <li><strong>Reklamlar (Google AdMob):</strong> Uygulamada reklam gösterilir. Reklamı sunmak, ölçmek ve (izin verirseniz) ilgi alanınıza uyarlamak için Google; reklam kimliğinizi, IP adresinizi, cihaz ve uygulama bilgilerini ve reklamla etkileşiminizi işler. Yetişkinlere yönelik ya da uygunsuz reklamlar engellenmiştir (en fazla "PG").</li>
+        <li><strong>Paylaşım:</strong> "Paylaş"a basarsanız sonuç görseli/metni, sizin seçtiğiniz uygulamaya sistemin paylaşım penceresi ile verilir; bu aktarımı siz başlatırsınız, biz görmeyiz.</li>
+        <li>Sonuçlar halk arasında bilinen altı yönteme (Çin takvimi, iki Maya takvimi yöntemi, kan yenilenmesi, Rh faktörü, belirtiler testi) dayanır, yalnızca eğlence amaçlıdır; tıbbi tahmin değildir.</li>
       </ul>
 
-      <hr class="divider">
+      <h2>3. Toplama Yöntemi ve Hukuki Sebep</h2>
+      <p>Reklamla ilgili veriler, reklam yazılımı (Google AdMob SDK'sı) aracılığıyla otomatik yoldan toplanır. Hukuki sebep açık rızanızdır (KVKK md. 5/1). Rızanız, uygulama ilk açıldığında Google'ın onay formu ve iOS'ta Apple'ın takip izni penceresi ile ayrı olarak istenir. Rıza vermezseniz uygulamayı kullanmaya devam edersiniz.</p>
 
-      <h3>4. Çocukların Gizliliği</h3>
-      <p>
-        Uygulama 13 yaşın altındaki çocuklara yönelik değildir. Çocuklardan bilerek
-        kişisel veri toplamayız.
-      </p>
+      <h2>4. Aktarım</h2>
+      <p>Reklam verileri Google LLC ve bağlı kuruluşlarına (ABD dâhil yurt dışı) aktarılır, yani yurt dışına çıkar. Google bu verileri kendi gizlilik politikasına (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>) göre işler. Google'ın bu verileri ne kadar sakladığı şu sayfada açıklanır: <a href="https://policies.google.com/technologies/retention">https://policies.google.com/technologies/retention</a>. Uygulamanın dağıtımı Apple App Store / Google Play üzerinden yapılır; mağazaların kendi politikaları geçerlidir. Veriler başka bir kişi ya da kuruma aktarılmaz. Bu aktarım, KVKK'nın 9. maddesi kapsamında yurt dışına aktarım sayılır.</p>
 
-      <hr class="divider">
-
-      <h3>5. Bilgilendirme Niteliği</h3>
-      <p>
-        Cinsiyet tahminleri geleneksel Çin takvimi yöntemine dayanır ve yalnızca
-        <strong>eğlence amaçlıdır</strong>; tıbbi bir tahmin değildir.
-      </p>
-
-      <hr class="divider">
-
-      <h3>6. Değişiklikler</h3>
-      <p>
-        Bu politika zaman zaman güncellenebilir. Güncel sürüm bu sayfada yayımlanır.
-      </p>
-
-      <hr class="divider">
-
-      <h3>7. İletişim</h3>
-      <p>
-        Sorularınız için:
-        <a href="mailto:atolye101@gmail.com">atolye101@gmail.com</a>
-      </p>
-    </div>
-  </div>
-
-  <!-- ===================== ENGLISH ===================== -->
-  <div class="container" data-lang="en">
-    <div class="card">
-      <h2>Privacy Policy</h2>
-      <p class="date">Last updated: June 2026</p>
-
-      <p>
-        This privacy policy explains how the <strong>Baby Gender Prediction</strong> app
-        handles your data. By using the app, you agree to this policy.
-      </p>
-
-      <hr class="divider">
-
-      <h3>1. Data We Collect</h3>
-      <p>
-        The app <strong>does not require an account, registration, or sign-in</strong>,
-        and does not collect personal identifiers such as your name or email.
-      </p>
-      <p style="margin-top:10px;">
-        Your predictions and selected language are stored <strong>locally on your
-        device only</strong>; this data never leaves your device and is not sent to us.
-      </p>
-
-      <hr class="divider">
-
-      <h3>2. Advertising</h3>
-      <p>
-        The app shows ads through Google's advertising service,
-        <strong>Google AdMob</strong>. AdMob may process data such as your device's
-        advertising identifier and general usage/device information to serve and
-        measure ads.
-      </p>
-      <p style="margin-top:10px;">
-        On iOS, you are asked for <strong>tracking permission (App Tracking
-        Transparency)</strong> at launch. If you allow it, ads may be personalized to
-        your interests; if you decline, ads are still shown but not personalized.
-      </p>
-      <p style="margin-top:10px;">
-        Adult or inappropriate ad content is blocked (maximum "PG" rating).
-      </p>
-
-      <hr class="divider">
-
-      <h3>3. Third-Party Services</h3>
-      <p>The app uses the following third-party services:</p>
+      <h2>5. Rızanızı Yönetme ve Geri Alma</h2>
       <ul>
-        <li><strong>Google AdMob</strong> — advertising
-          (<a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>)</li>
-        <li><strong>Apple App Store</strong> — app distribution</li>
+        <li>iOS: Ayarlar &gt; Gizlilik ve Güvenlik &gt; Takip bölümünden izni kapatabilirsiniz.</li>
+        <li>Android: Ayarlar &gt; Google &gt; Reklamlar bölümünden reklam kimliğinizi sıfırlayabilir ya da silebilirsiniz.</li>
+        <li>Google'ın onay formundaki seçiminizi uygulama içinden değiştirebilirsiniz: bilgi (i) ekranı &gt; Gizlilik seçenekleri.</li>
       </ul>
 
-      <hr class="divider">
+      <h2>6. Çocuklar</h2>
+      <p>Uygulama 13 yaşın altındaki çocuklara yönelik değildir; bilerek çocuklardan kişisel veri toplamayız.</p>
 
-      <h3>4. Children's Privacy</h3>
-      <p>
-        The app is not directed at children under 13. We do not knowingly collect
-        personal data from children.
-      </p>
+      <h2>7. Haklarınız (KVKK md. 11)</h2>
+      <p>Veri sorumlusuna başvurarak şunları isteyebilirsiniz: kişisel verilerinizin işlenip işlenmediğini öğrenme · işlenmişse bilgi isteme · işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme · yurt içinde ya da yurt dışında aktarıldığı üçüncü kişileri bilme · eksik ya da yanlış işlenmişse düzeltilmesini isteme · KVKK md. 7 çerçevesinde silinmesini ya da yok edilmesini isteme · düzeltme ve silme işlemlerinin aktarılan üçüncü kişilere bildirilmesini isteme · yalnızca otomatik sistemlerle yapılan analiz sonucu aleyhinize bir sonuca itiraz etme · kanuna aykırı işleme yüzünden zarara uğrarsanız zararın giderilmesini isteme.</p>
 
-      <hr class="divider">
+      <h2>8. Başvuru</h2>
+      <p>Taleplerinizi yukarıdaki e-posta adresine yazabilirsiniz. Başvurunuz en geç 30 gün içinde ücretsiz olarak sonuçlandırılır (KVKK md. 13). Rızanızı istediğiniz zaman geri alabilirsiniz (bkz. bölüm 5).</p>
 
-      <h3>5. For Entertainment Only</h3>
-      <p>
-        Gender predictions are based on the traditional Chinese calendar method and are
-        <strong>for entertainment purposes only</strong>; they are not a medical prediction.
-      </p>
+      <h2>9. Değişiklikler</h2>
+      <p>Bu metin zaman zaman güncellenebilir; güncel sürüm bu sayfada yayımlanır.</p>
+    </section>
 
-      <hr class="divider">
+    <!-- ENGLISH -->
+    <section id="content-en" hidden>
+      <p>This notice explains how your personal data is processed when you use the Baby Gender Prediction app, in accordance with Article 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK).</p>
 
-      <h3>6. Changes</h3>
-      <p>
-        This policy may be updated from time to time. The current version is published
-        on this page.
-      </p>
+      <h2>1. Data Controller</h2>
+      <p>Sibel Yel (Atölye 101)<br>Email: <a href="mailto:atolye101@gmail.com">atolye101@gmail.com</a></p>
 
-      <hr class="divider">
+      <h2>2. What Data Is Processed and Why</h2>
+      <ul>
+        <li><strong>There is no account.</strong> The app does not ask for your name, email or location; it does not use camera, microphone, photo or contacts permissions.</li>
+        <li><strong>Data that stays on your device:</strong> The birth date and conception date you enter, the result, your favorites (up to 50 entries) and your chosen language are stored only on your device, to show your history list. This data is not sent to us or anyone else; it is deleted when you delete the app or clear the history.</li>
+        <li><strong>Ads (Google AdMob):</strong> The app shows ads. To serve and measure ads and (if you allow it) to tailor them to your interests, Google processes your advertising ID, IP address, device and app information, and your interactions with ads. Adult or inappropriate ads are blocked (maximum rating "PG").</li>
+        <li><strong>Sharing:</strong> If you tap "Share", the result image/text is handed to the app you choose through the system share sheet; you start this transfer and we do not see it.</li>
+        <li>Results are based on six well-known folk methods (Chinese calendar, two Mayan calendar methods, blood renewal, Rh factor, symptoms quiz) and are for entertainment only; they are not a medical prediction.</li>
+      </ul>
 
-      <h3>7. Contact</h3>
-      <p>
-        For questions:
-        <a href="mailto:atolye101@gmail.com">atolye101@gmail.com</a>
-      </p>
-    </div>
+      <h2>3. Collection Method and Legal Basis</h2>
+      <p>Ad-related data is collected automatically through the advertising software (Google AdMob SDK). The legal basis is your explicit consent (KVKK Art. 5/1). Your consent is requested separately when the app is first opened: through Google's consent form and, on iOS, through Apple's tracking permission prompt. If you do not consent, you can keep using the app.</p>
+
+      <h2>4. Transfers</h2>
+      <p>Ad data is transferred to Google LLC and its affiliates (abroad, including the USA), meaning it leaves Türkiye. Google processes this data in line with its own privacy policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). How long Google keeps this data is explained here: <a href="https://policies.google.com/technologies/retention">https://policies.google.com/technologies/retention</a>. The app is distributed through the Apple App Store / Google Play; the stores' own policies apply. Data is not transferred to any other person or organization. This counts as a transfer of personal data abroad under Article 9 of the KVKK.</p>
+
+      <h2>5. Managing and Withdrawing Your Consent</h2>
+      <ul>
+        <li>iOS: Settings &gt; Privacy &amp; Security &gt; Tracking — turn off the permission.</li>
+        <li>Android: Settings &gt; Google &gt; Ads — reset or delete your advertising ID.</li>
+        <li>You can change your choice in Google's consent form from within the app: info (i) screen &gt; Privacy options.</li>
+      </ul>
+
+      <h2>6. Children</h2>
+      <p>The app is not directed at children under 13; we do not knowingly collect personal data from children.</p>
+
+      <h2>7. Your Rights (KVKK Art. 11)</h2>
+      <p>By applying to the data controller you may: learn whether your personal data is processed · request information if it has been processed · learn the purpose of processing and whether it is used for that purpose · know the third parties in Türkiye or abroad to whom it is transferred · request correction if it is incomplete or inaccurate · request erasure or destruction under KVKK Art. 7 · request that corrections and erasures be notified to the third parties it was transferred to · object to a result against you arising solely from automated analysis · claim compensation if you suffer damage from unlawful processing.</p>
+
+      <h2>8. Applications</h2>
+      <p>You can send your requests to the email address above. Your application will be concluded free of charge within 30 days at the latest (KVKK Art. 13). You can withdraw your consent at any time (see section 5).</p>
+
+      <h2>9. Changes</h2>
+      <p>This notice may be updated from time to time; the current version is published on this page.</p>
+    </section>
+
   </div>
+</main>
 
-  <footer>
-    &copy; 2026 Baby Gender Prediction
-  </footer>
+<footer>© 2026 Baby Gender Prediction · Son güncelleme / Last updated: 08.12.2026</footer>
 
-  <script>
-    function setLang(lang) {
-      document.documentElement.lang = lang;
-      document.querySelectorAll('[data-lang]').forEach(el => {
-        el.classList.toggle('show', el.dataset.lang === lang);
-      });
-      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-      try { localStorage.setItem('lang', lang); } catch (e) {}
-    }
-    var saved = null;
-    try { saved = localStorage.getItem('lang'); } catch (e) {}
-    var initial = saved || ((navigator.language || 'tr').toLowerCase().startsWith('tr') ? 'tr' : 'en');
-    setLang(initial);
-  </script>
+<script>
+  function setLang(lang) {
+    var tr = lang === 'tr';
+    document.getElementById('content-tr').hidden = !tr;
+    document.getElementById('content-en').hidden = tr;
+    document.getElementById('btn-tr').classList.toggle('active', tr);
+    document.getElementById('btn-en').classList.toggle('active', !tr);
+    document.getElementById('hdr-sub').textContent = tr ? 'Gizlilik Politikası ve Aydınlatma Metni' : 'Privacy Policy and Information Notice';
+    document.documentElement.lang = lang;
+    document.title = 'Baby Gender Prediction — ' + (tr ? 'Gizlilik Politikası' : 'Privacy Policy');
+  }
+  if (/^en\b/i.test(navigator.language || '') || location.hash === '#en') setLang('en');
+</script>
 
 </body>
 </html>
